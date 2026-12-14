@@ -7,6 +7,7 @@ I like owning things end to end: deciding what to build, designing it, shipping 
 ## AI work
 
 - **[Credit Hunter](https://github.com/CraigMerchant/ThemeParkCoasterCreditHunter)** ([live demo](https://hunter.themeparkatlas.app/)): a Claude agent that plans theme park trips around the roller coasters you haven't ridden. Typed tools over Postgres, reasoning streamed live to a React UI, guardrails on cost and tokens, an isolated test suite, and an eval harness I used to choose the production model on quality and cost.
+- **[Claude Code setup](https://github.com/CraigMerchant/claude-code-setup)**: the skills, hooks, subagents and guidelines I use on every project, and how I check what coding agents write before it ships.
 - **[AI Feature Starter](https://github.com/CraigMerchant/ai_feature_starter)** ([live demo](https://ai-feature-starter.craigmerchant.com/)): a TypeScript starting point for AI features, with an agent core, pluggable use cases, RAG, tracing, evals in CI and guardrails.
 
 ## Things I've built and run
